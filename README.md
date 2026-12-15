@@ -109,7 +109,7 @@ Blank input (`None`, `""`, whitespace, and NaN for numbers) is missing data, not
 
 ### Maintenance
 
-indoparse is maintained **best-effort** by one person. The scope is deliberately small so it can stay stable: bug reports with a failing example are very welcome; new formats are considered against the [roadmap](docs/roadmap.md). Changes are listed in the [CHANGELOG](CHANGELOG.md).
+indoparse is maintained **best-effort** by one person. The scope is deliberately small so it can stay stable: bug reports with a failing example are very welcome; new formats are considered against the [roadmap](docs/roadmap.md). See [CONTRIBUTING](CONTRIBUTING.md) before opening an issue or pull request. Changes are listed in the [CHANGELOG](CHANGELOG.md).
 
 ### License
 
@@ -195,7 +195,7 @@ Nilai kosong (`None`, `""`, spasi, dan NaN untuk angka) dianggap data yang tidak
 
 ### Perawatan
 
-indoparse dirawat **sebisanya (best-effort)** oleh satu orang. Cakupannya sengaja kecil supaya stabil. Laporan bug dengan contoh yang gagal sangat diterima; format baru dipertimbangkan sesuai [roadmap](docs/roadmap.md). Perubahan dicatat di [CHANGELOG](CHANGELOG.md). Dokumentasi pengembangan (spesifikasi, ADR) ada di [`docs/`](docs/README.md).
+indoparse dirawat **sebisanya (best-effort)** oleh satu orang. Cakupannya sengaja kecil supaya stabil. Laporan bug dengan contoh yang gagal sangat diterima; format baru dipertimbangkan sesuai [roadmap](docs/roadmap.md). Baca [CONTRIBUTING](CONTRIBUTING.md) sebelum membuka issue atau pull request. Perubahan dicatat di [CHANGELOG](CHANGELOG.md). Dokumentasi pengembangan (spesifikasi, ADR) ada di [`docs/`](docs/README.md).
 
 ### Lisensi
 

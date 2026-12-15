@@ -4,6 +4,7 @@ Semua perubahan penting dicatat di sini. Format mengikuti [Keep a Changelog](htt
 
 | Tanggal | Versi / PR | Perubahan | Spesifikasi / ADR |
 | --- | --- | --- | --- |
+| 2026-12-15 | — | Panduan kontribusi, formulir issue, templat PR | — |
 | 2026-12-15 | 0.2.0 (belum dirilis) | `parse_nik`: cek format NIK, membaca wilayah, tanggal lahir, jenis kelamin | [v0.2-nik](docs/specs/v0.2-nik.md), [0005](docs/adr/0005-hasil-nik-berupa-objek.md) |
 | 2026-12-15 | 0.1.0 | Rilis pertama (tag `v0.1.0`; terbit di PyPI menyusul): angka, rupiah, tanggal, nomor HP; repo publik, CI, rilis otomatis | [v0.1](docs/specs/v0.1.md), [0001](docs/adr/0001-python-tanpa-dependensi.md), [0002](docs/adr/0002-api-strict-dan-lenient.md), [0003](docs/adr/0003-lisensi-mit.md), [0004](docs/adr/0004-rilis-pypi-trusted-publishing.md) |
 
@@ -15,6 +16,8 @@ Semua perubahan penting dicatat di sini. Format mengikuti [Keep a Changelog](htt
 - `indoparse.nik.PROVINCES`: 38 kode provinsi dan namanya saat ini (Kepmendagri kode wilayah 2022 dan 2025), termasuk kode Papua `91`–`96`.
 - `IndoParseError.kind` bisa bernilai `"nik"`.
 - Tes tabel dan property test NIK; `parse_nik` ikut di tes konsistensi strict/lenient.
+- `CONTRIBUTING.md` (dua bahasa): ekspektasi perawatan best-effort, cara melapor bug dengan satu nilai, syarat format baru (spesifikasi dulu), langkah pull request.
+- Formulir issue GitHub (`.github/ISSUE_TEMPLATE/`): laporan bug (fungsi, pemanggilan, hasil diharapkan dan didapat, versi) dan permintaan fitur (contoh nilai, kebutuhan, cakupan), plus templat pull request. Semua mengingatkan agar tidak menempelkan data pribadi sungguhan.
 
 ### Diubah
 

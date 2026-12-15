@@ -1,0 +1,61 @@
+name: Bug report / Laporan bug
+description: A value that is read wrongly, or not read at all. / Nilai yang terbaca salah atau tidak terbaca.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        One value per report is ideal: it becomes a test case. **Don't paste real personal data** (NIKs, phone numbers, names): change the digits so the shape stays the same.
+
+        Satu nilai per laporan paling ideal: isinya jadi kasus tes. **Jangan menempelkan data pribadi sungguhan** (NIK, nomor HP, nama): ganti digitnya supaya bentuknya tetap sama.
+  - type: dropdown
+    id: function
+    attributes:
+      label: Function / Fungsi
+      options:
+        - parse_number
+        - parse_rupiah
+        - infer_number_style
+        - format_number / format_rupiah
+        - parse_date
+        - format_date
+        - normalize_phone
+        - parse_nik
+        - Other / Lainnya
+    validations:
+      required: true
+  - type: textarea
+    id: call
+    attributes:
+      label: Call / Pemanggilan
+      description: The exact call, with any options. / Pemanggilan persis, dengan opsinya.
+      placeholder: parse_rupiah("Rp 1,5jt", strict=True)
+      render: python
+    validations:
+      required: true
+  - type: input
+    id: expected
+    attributes:
+      label: Expected / Diharapkan
+      placeholder: "1500000"
+    validations:
+      required: true
+  - type: input
+    id: actual
+    attributes:
+      label: Actual / Hasilnya
+      placeholder: None
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Where the value comes from / Asal nilainya
+      description: Optional. E.g. an Excel export from a bank, a Google Form. / Opsional. Mis. ekspor Excel dari bank, Google Form.
+  - type: input
+    id: version
+    attributes:
+      label: indoparse and Python version / Versi indoparse dan Python
+      placeholder: indoparse 0.2.0, Python 3.12
+    validations:
+      required: true

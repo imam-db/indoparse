@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Contributing guide / Panduan kontribusi
+    url: https://github.com/imam-db/indoparse/blob/main/CONTRIBUTING.md
+    about: How reports and new formats are handled. / Cara laporan dan format baru ditangani.

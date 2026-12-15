@@ -1,0 +1,34 @@
+name: Feature request / Permintaan fitur
+description: A new format or option. / Format atau opsi baru.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        indoparse is maintained best-effort with a deliberately small scope, so please read [CONTRIBUTING](https://github.com/imam-db/indoparse/blob/main/CONTRIBUTING.md) and the [roadmap](https://github.com/imam-db/indoparse/blob/main/docs/roadmap.md) first. Real examples help most.
+
+        indoparse dirawat best-effort dengan cakupan yang sengaja kecil. Baca dulu [CONTRIBUTING](https://github.com/imam-db/indoparse/blob/main/CONTRIBUTING.md) dan [roadmap](https://github.com/imam-db/indoparse/blob/main/docs/roadmap.md). Contoh nyata paling membantu.
+  - type: textarea
+    id: examples
+    attributes:
+      label: Example values and the results you want / Contoh nilai dan hasil yang diinginkan
+      description: Several values as they appear in real data (with personal data changed). / Beberapa nilai seperti di data sungguhan (data pribadi diganti).
+      placeholder: |
+        "Rp 1,5 jt/bln"  ->  1500000
+        "Rp1.500.000/bulan"  ->  1500000
+    validations:
+      required: true
+  - type: textarea
+    id: need
+    attributes:
+      label: Why you need it / Kenapa dibutuhkan
+      description: What data you're cleaning and how often this shape appears. / Data apa yang dibersihkan dan seberapa sering bentuk ini muncul.
+    validations:
+      required: true
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Scope / Cakupan
+      options:
+        - label: It needs no runtime dependency and no data that has to be kept up to date. / Tidak butuh dependensi runtime dan tidak butuh data yang harus terus diperbarui.
+        - label: I could help with a spec or a pull request. / Saya bisa membantu menulis spesifikasi atau pull request.

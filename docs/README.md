@@ -10,6 +10,7 @@
 | [`specs/`](specs/) | Rincian teknis fitur: tujuan, desain, tes, kriteria selesai. Ditulis sebelum implementasi |
 | [`roadmap.md`](roadmap.md) | Rencana dan status fitur |
 | [`rilis.md`](rilis.md) | Langkah merilis versi baru ke PyPI |
+| [`../CONTRIBUTING.md`](../CONTRIBUTING.md) | Cara melapor bug, meminta format baru, dan mengirim pull request (dua bahasa); formulir issue di `.github/ISSUE_TEMPLATE/` |
 | [`../CLAUDE.md`](../CLAUDE.md) | Aturan kerja untuk asisten AI di repo ini |
 
 ## Alur kerja
