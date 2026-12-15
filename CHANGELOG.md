@@ -4,7 +4,14 @@ Semua perubahan penting dicatat di sini. Format mengikuti [Keep a Changelog](htt
 
 | Tanggal | Versi / PR | Perubahan | Spesifikasi / ADR |
 | --- | --- | --- | --- |
+| 2026-12-15 | — | Spesifikasi cek NIK untuk v0.2 (disetujui) | [v0.2-nik](docs/specs/v0.2-nik.md) |
 | 2026-12-15 | 0.1.0 | Rilis pertama (tag `v0.1.0`; terbit di PyPI menyusul): angka, rupiah, tanggal, nomor HP; repo publik, CI, rilis otomatis | [v0.1](docs/specs/v0.1.md), [0001](docs/adr/0001-python-tanpa-dependensi.md), [0002](docs/adr/0002-api-strict-dan-lenient.md), [0003](docs/adr/0003-lisensi-mit.md), [0004](docs/adr/0004-rilis-pypi-trusted-publishing.md) |
+
+## Belum dirilis
+
+### Ditambah
+
+- Spesifikasi `parse_nik` untuk v0.2 ([v0.2-nik](docs/specs/v0.2-nik.md)), disetujui: hasil berupa objek `NIK` dengan `province_name` dan `sex` `"male"`/`"female"`.
 
 ## [0.1.0] - 2026-12-15
 
