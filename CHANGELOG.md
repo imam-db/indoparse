@@ -12,7 +12,7 @@ Semua perubahan penting dicatat di sini. Format mengikuti [Keep a Changelog](htt
 ### Ditambah
 
 - Repo publik [imam-db/indoparse](https://github.com/imam-db/indoparse).
-- CI GitHub Actions (`.github/workflows/ci.yml`): `ruff check` dan `ruff format --check`, `pytest` di Python 3.10–3.13, dan `uv build`, pada push ke `main` dan setiap pull request.
+- CI GitHub Actions (`.github/workflows/ci.yml`): `ruff check` dan `ruff format --check`, `pytest` di Python 3.10–3.13, dan `uv build`, pada push ke `main` dan setiap pull request. Memakai `actions/checkout@v7` dan `astral-sh/setup-uv@v10.4.2` (Node 24).
 - Lencana CI di README dan `.gitattributes` (akhir baris LF).
 
 ## [0.1.0] - belum dirilis
