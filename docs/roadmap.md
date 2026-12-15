@@ -10,7 +10,7 @@ indoparse dirawat best-effort, jadi roadmap ini berisi **kemungkinan**, bukan ja
 | `parse_rupiah` (termasuk `rb`, `jt`, `M`, `T`), `format_rupiah` | 0.1 | Selesai | [v0.1](specs/v0.1.md) |
 | `parse_date`, `format_date` | 0.1 | Selesai | [v0.1](specs/v0.1.md) |
 | `normalize_phone` (nomor HP) | 0.1 | Selesai | [v0.1](specs/v0.1.md) |
-| Repo GitHub publik + CI (GitHub Actions) | 0.1 | Menunggu persetujuan | |
+| Repo GitHub publik + CI (GitHub Actions) | 0.1 | Selesai | |
 | Rilis ke PyPI | 0.1 | Menunggu persetujuan | |
 
 ## Ide untuk v0.2

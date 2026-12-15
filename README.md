@@ -1,5 +1,7 @@
 # indoparse
 
+[![CI](https://github.com/imam-db/indoparse/actions/workflows/ci.yml/badge.svg)](https://github.com/imam-db/indoparse/actions/workflows/ci.yml)
+
 Parse messy Indonesian data: rupiah amounts, `1.500.000,50` numbers, `17 Agustus 1945` dates, and mobile numbers. Pure functions, zero dependencies, Python 3.10+.
 
 [English](#english) · [Bahasa Indonesia](#bahasa-indonesia)

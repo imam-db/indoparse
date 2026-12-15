@@ -7,6 +7,7 @@ Library Python kecil untuk membaca data Indonesia yang berantakan (rupiah, angka
 - `uv run pytest` — tes tabel, property test `hypothesis`, dan doctest di `src/`
 - `uv run ruff check` dan `uv run ruff format --check` — lint dan format
 - `uv build` — membuat sdist dan wheel di `dist/`
+- CI: `.github/workflows/ci.yml` menjalankan lint, tes (Python 3.10–3.13), dan build di setiap push ke `main` dan PR
 
 ## Struktur
 
@@ -27,4 +28,4 @@ Library Python kecil untuk membaca data Indonesia yang berantakan (rupiah, angka
 - Keputusan yang sulit diubah dicatat sebagai ADR baru di `docs/adr/` (ADR yang diterima tidak diubah; buat yang baru dan tandai yang lama "Digantikan oleh NNNN").
 - Fitur menengah ke atas punya spesifikasi di `docs/specs/` sebelum dikerjakan; status di `docs/roadmap.md`.
 - Bahasa dokumen: Indonesia, kecuali `README.md` yang dwibahasa (Inggris lalu Indonesia). Pesan error dan docstring kode dalam bahasa Inggris. Peta dokumen: `docs/README.md`.
-- Membuat repo GitHub, menjadikannya publik, menambah CI, atau merilis ke PyPI hanya setelah pemilik setuju.
+- Repo: github.com/imam-db/indoparse (publik). Merilis ke PyPI hanya setelah pemilik setuju.

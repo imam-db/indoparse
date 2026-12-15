@@ -4,7 +4,16 @@ Semua perubahan penting dicatat di sini. Format mengikuti [Keep a Changelog](htt
 
 | Tanggal | Versi / PR | Perubahan | Spesifikasi / ADR |
 | --- | --- | --- | --- |
+| 2026-12-15 | — | Repo GitHub publik dan CI (GitHub Actions) | — |
 | 2026-12-15 | 0.1.0 (belum dirilis) | Versi pertama: angka, rupiah, tanggal, nomor HP | [v0.1](docs/specs/v0.1.md), [0001](docs/adr/0001-python-tanpa-dependensi.md), [0002](docs/adr/0002-api-strict-dan-lenient.md), [0003](docs/adr/0003-lisensi-mit.md) |
+
+## Belum dirilis
+
+### Ditambah
+
+- Repo publik [imam-db/indoparse](https://github.com/imam-db/indoparse).
+- CI GitHub Actions (`.github/workflows/ci.yml`): `ruff check` dan `ruff format --check`, `pytest` di Python 3.10–3.13, dan `uv build`, pada push ke `main` dan setiap pull request.
+- Lencana CI di README dan `.gitattributes` (akhir baris LF).
 
 ## [0.1.0] - belum dirilis
 
