@@ -1,0 +1,22 @@
+# Changelog
+
+Semua perubahan penting dicatat di sini. Format mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/), versi mengikuti [Semantic Versioning](https://semver.org/lang/id/). Yang terbaru di atas.
+
+| Tanggal | Versi / PR | Perubahan | Spesifikasi / ADR |
+| --- | --- | --- | --- |
+| 2026-12-15 | 0.1.0 (belum dirilis) | Versi pertama: angka, rupiah, tanggal, nomor HP | [v0.1](docs/specs/v0.1.md), [0001](docs/adr/0001-python-tanpa-dependensi.md), [0002](docs/adr/0002-api-strict-dan-lenient.md), [0003](docs/adr/0003-lisensi-mit.md) |
+
+## [0.1.0] - belum dirilis
+
+### Ditambah
+
+- `parse_number`: angka gaya Indonesia (`1.500.000,50`) dan internasional (`1,500,000.50`), `style` `auto`/`id`/`intl`, awalan `Rp`/`IDR`, akhiran `,-`, spasi di dalam angka, negatif `-` dan `(…)`.
+- `infer_number_style`: menebak gaya satu kolom.
+- `parse_rupiah`: semua yang dibaca `parse_number` ditambah singkatan `rb`/`ribu`/`k`, `jt`/`juta`, `M`/`miliar`/`milyar`, `T`/`triliun`.
+- `format_number`, `format_rupiah`: kebalikan dari parser, pembulatan half-up.
+- `parse_date`: nama bulan Indonesia dan Inggris beserta singkatannya, nama hari di depan dibuang, tanggal angka hari di depan, `order` `auto`/`dmy`/`mdy`/`ymd`, bagian jam dibuang, tahun dua digit hanya bersama nama bulan.
+- `format_date`: `"15 Mei 1996"`, opsi nama hari dan singkatan bulan.
+- `normalize_phone`: nomor HP Indonesia ke format `local`/`intl`/`wa`, termasuk nol setelah kode negara (`+62 (0)812…`) dan angka yang kehilangan nol di depan.
+- Mode lenient (bawaan, `None`) dan strict (`IndoParseError`); nilai kosong selalu `None`.
+- Tes tabel (kasus dari Excel Validator) dan property test `hypothesis` (round trip format → parse, konsistensi strict/lenient), doctest, `ruff`.
+- Dokumentasi: README dwibahasa, spesifikasi v0.1, ADR 0001–0003, roadmap, peta dokumen, `CLAUDE.md`.
