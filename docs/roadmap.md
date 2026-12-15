@@ -11,7 +11,7 @@ indoparse dirawat best-effort, jadi roadmap ini berisi **kemungkinan**, bukan ja
 | `parse_date`, `format_date` | 0.1 | Selesai | [v0.1](specs/v0.1.md) |
 | `normalize_phone` (nomor HP) | 0.1 | Selesai | [v0.1](specs/v0.1.md) |
 | Repo GitHub publik + CI (GitHub Actions) | 0.1 | Selesai | |
-| Rilis ke PyPI | 0.1 | Menunggu persetujuan | |
+| Rilis ke PyPI (0.1.0) | 0.1 | Selesai | [ADR 0004](adr/0004-rilis-pypi-trusted-publishing.md) |
 
 ## Ide untuk v0.2
 

@@ -11,3 +11,4 @@ Aturan:
 | [0001](0001-python-tanpa-dependensi.md) | Python murni tanpa dependensi runtime | Diterima |
 | [0002](0002-api-strict-dan-lenient.md) | API strict dan lenient lewat argumen `strict` | Diterima |
 | [0003](0003-lisensi-mit.md) | Lisensi MIT | Diterima |
+| [0004](0004-rilis-pypi-trusted-publishing.md) | Rilis ke PyPI lewat Trusted Publishing | Diterima |

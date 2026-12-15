@@ -4,18 +4,12 @@ Semua perubahan penting dicatat di sini. Format mengikuti [Keep a Changelog](htt
 
 | Tanggal | Versi / PR | Perubahan | Spesifikasi / ADR |
 | --- | --- | --- | --- |
-| 2026-12-15 | — | Repo GitHub publik dan CI (GitHub Actions) | — |
-| 2026-12-15 | 0.1.0 (belum dirilis) | Versi pertama: angka, rupiah, tanggal, nomor HP | [v0.1](docs/specs/v0.1.md), [0001](docs/adr/0001-python-tanpa-dependensi.md), [0002](docs/adr/0002-api-strict-dan-lenient.md), [0003](docs/adr/0003-lisensi-mit.md) |
+| 2026-12-15 | 0.1.0 | Rilis pertama ke PyPI: angka, rupiah, tanggal, nomor HP; repo publik, CI, rilis otomatis | [v0.1](docs/specs/v0.1.md), [0001](docs/adr/0001-python-tanpa-dependensi.md), [0002](docs/adr/0002-api-strict-dan-lenient.md), [0003](docs/adr/0003-lisensi-mit.md), [0004](docs/adr/0004-rilis-pypi-trusted-publishing.md) |
 
-## Belum dirilis
+## [0.1.0] - 2026-12-15
 
-### Ditambah
+Rilis pertama, di [PyPI](https://pypi.org/project/indoparse/0.1.0/).
 
-- Repo publik [imam-db/indoparse](https://github.com/imam-db/indoparse).
-- CI GitHub Actions (`.github/workflows/ci.yml`): `ruff check` dan `ruff format --check`, `pytest` di Python 3.10–3.13, dan `uv build`, pada push ke `main` dan setiap pull request. Memakai `actions/checkout@v7` dan `astral-sh/setup-uv@v10.4.2` (Node 24).
-- Lencana CI di README dan `.gitattributes` (akhir baris LF).
-
-## [0.1.0] - belum dirilis
 
 ### Ditambah
 
@@ -29,3 +23,7 @@ Semua perubahan penting dicatat di sini. Format mengikuti [Keep a Changelog](htt
 - Mode lenient (bawaan, `None`) dan strict (`IndoParseError`); nilai kosong selalu `None`.
 - Tes tabel (kasus dari Excel Validator) dan property test `hypothesis` (round trip format → parse, konsistensi strict/lenient), doctest, `ruff`.
 - Dokumentasi: README dwibahasa, spesifikasi v0.1, ADR 0001–0003, roadmap, peta dokumen, `CLAUDE.md`.
+- Repo publik [imam-db/indoparse](https://github.com/imam-db/indoparse).
+- CI GitHub Actions (`.github/workflows/ci.yml`): `ruff check` dan `ruff format --check`, `pytest` di Python 3.10–3.13, dan `uv build`, pada push ke `main` dan setiap pull request. Memakai `actions/checkout@v7` dan `astral-sh/setup-uv@v10.4.2` (Node 24).
+- Rilis otomatis (`.github/workflows/release.yml`): tag `vX.Y.Z` memeriksa versi, menjalankan lint dan tes, membangun paket, lalu menerbitkannya ke PyPI lewat Trusted Publishing ([ADR 0004](docs/adr/0004-rilis-pypi-trusted-publishing.md)). Panduan rilis di `docs/rilis.md`.
+- Lencana CI dan PyPI di README, `.gitattributes` (akhir baris LF).

@@ -1,6 +1,8 @@
 # indoparse
 
 [![CI](https://github.com/imam-db/indoparse/actions/workflows/ci.yml/badge.svg)](https://github.com/imam-db/indoparse/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/indoparse)](https://pypi.org/project/indoparse/)
+[![Python](https://img.shields.io/pypi/pyversions/indoparse)](https://pypi.org/project/indoparse/)
 
 Parse messy Indonesian data: rupiah amounts, `1.500.000,50` numbers, `17 Agustus 1945` dates, and mobile numbers. Pure functions, zero dependencies, Python 3.10+.
 
@@ -17,8 +19,6 @@ pip install indoparse
 # or
 uv add indoparse
 ```
-
-> Not on PyPI yet. Until the first release, install from the repository.
 
 ### Examples
 
@@ -108,8 +108,6 @@ pip install indoparse
 # atau
 uv add indoparse
 ```
-
-> Belum ada di PyPI. Sampai rilis pertama, pasang dari repositori.
 
 ### Contoh
 
