@@ -14,6 +14,8 @@ Parse messy Indonesian data: rupiah amounts, `1.500.000,50` numbers, `17 Agustus
 
 ### Install
 
+> First PyPI release is pending. Until then: `pip install git+https://github.com/imam-db/indoparse@v0.1.0`
+
 ```bash
 pip install indoparse
 # or
@@ -102,6 +104,8 @@ indoparse is maintained **best-effort** by one person. The scope is deliberately
 ## Bahasa Indonesia
 
 ### Pasang
+
+> Rilis pertama di PyPI masih tertunda. Sementara itu: `pip install git+https://github.com/imam-db/indoparse@v0.1.0`
 
 ```bash
 pip install indoparse
