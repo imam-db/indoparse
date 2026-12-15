@@ -11,7 +11,7 @@ Library Python kecil untuk membaca data Indonesia yang berantakan (rupiah, angka
 
 ## Struktur
 
-- `src/indoparse/` — `numbers.py` (angka, rupiah, format), `dates.py`, `phone.py`, `_errors.py`; API publik diekspor dari `__init__.py`
+- `src/indoparse/` — `numbers.py` (angka, rupiah, format), `dates.py`, `phone.py`, `nik.py` (NIK dan tabel kode provinsi), `_errors.py`; API publik diekspor dari `__init__.py`
 - `tests/` — satu file per modul plus `test_properties.py`
 - `docs/specs/` — spesifikasi; `docs/adr/` — keputusan; `docs/roadmap.md` — status
 

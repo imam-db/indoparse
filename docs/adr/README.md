@@ -12,3 +12,4 @@ Aturan:
 | [0002](0002-api-strict-dan-lenient.md) | API strict dan lenient lewat argumen `strict` | Diterima |
 | [0003](0003-lisensi-mit.md) | Lisensi MIT | Diterima |
 | [0004](0004-rilis-pypi-trusted-publishing.md) | Rilis ke PyPI lewat Trusted Publishing | Diterima |
+| [0005](0005-hasil-nik-berupa-objek.md) | `parse_nik` mengembalikan objek `NIK` | Diterima |

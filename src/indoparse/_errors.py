@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from typing import Literal
 
-Kind = Literal["number", "rupiah", "date", "phone"]
+Kind = Literal["number", "rupiah", "date", "phone", "nik"]
 
 
 class IndoParseError(ValueError):
@@ -12,7 +12,7 @@ class IndoParseError(ValueError):
 
     Attributes:
         value: the input as it was given.
-        kind: what was being read: ``"number"``, ``"rupiah"``, ``"date"`` or ``"phone"``.
+        kind: what was being read: ``"number"``, ``"rupiah"``, ``"date"``, ``"phone"`` or ``"nik"``.
     """
 
     def __init__(self, value: object, kind: Kind) -> None:
@@ -26,6 +26,7 @@ _NOUNS: dict[str, str] = {
     "rupiah": "rupiah amount",
     "date": "date",
     "phone": "phone number",
+    "nik": "NIK",
 }
 
 

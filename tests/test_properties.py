@@ -14,6 +14,7 @@ from indoparse import (
     format_rupiah,
     normalize_phone,
     parse_date,
+    parse_nik,
     parse_number,
     parse_rupiah,
 )
@@ -75,7 +76,7 @@ def test_phone_prefixes_and_formats_agree(subscriber, prefix):
         assert normalize_phone(written, format=fmt) == written  # idempotent
 
 
-PARSERS = [parse_number, parse_rupiah, parse_date, normalize_phone]
+PARSERS = [parse_number, parse_rupiah, parse_date, normalize_phone, parse_nik]
 
 
 @pytest.mark.parametrize("parse", PARSERS)

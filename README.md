@@ -4,7 +4,7 @@
 [![PyPI](https://img.shields.io/pypi/v/indoparse)](https://pypi.org/project/indoparse/)
 [![Python](https://img.shields.io/pypi/pyversions/indoparse)](https://pypi.org/project/indoparse/)
 
-Parse messy Indonesian data: rupiah amounts, `1.500.000,50` numbers, `17 Agustus 1945` dates, and mobile numbers. Pure functions, zero dependencies, Python 3.10+.
+Parse messy Indonesian data: rupiah amounts, `1.500.000,50` numbers, `17 Agustus 1945` dates, mobile numbers, and NIKs. Pure functions, zero dependencies, Python 3.10+.
 
 [English](#english) · [Bahasa Indonesia](#bahasa-indonesia)
 
@@ -28,7 +28,7 @@ uv add indoparse
 from datetime import date
 from indoparse import (
     parse_number, parse_rupiah, infer_number_style,
-    parse_date, normalize_phone,
+    parse_date, normalize_phone, parse_nik,
     format_number, format_rupiah, format_date,
 )
 
@@ -55,6 +55,21 @@ format_rupiah(7500000)                            # 'Rp 7.500.000'
 format_date(date(1996, 5, 15), weekday=True)      # 'Rabu, 15 Mei 1996'
 ```
 
+### NIK (national identity number)
+
+```python
+nik = parse_nik("3171 0141 0190 0001")  # synthetic example
+nik.province_name   # 'DKI Jakarta'
+nik.district_code   # '317101'
+nik.birth_date      # date(1990, 1, 1)
+nik.sex             # 'female'  (women have 40 added to the day of birth)
+```
+
+- `parse_nik` checks the **format** only. A NIK has no check digit, so a NIK that passes is not necessarily registered.
+- Spaces, dots and dashes are ignored, and `int` input works. **`float` input is rejected**: Excel keeps only 15 significant digits, so a NIK stored as a number has already lost its last digit. Format the column as Text before typing or pasting NIKs.
+- The birth year's century is the most recent one that isn't in the future (pass `today=` for a fixed reference). Anyone aged 100 or more reads as 100 years younger.
+- `province_name` is today's name for the code. For NIKs issued in Papua before the 2022 split, code `91` was Papua Barat and `94` was Papua.
+
 ### Lenient by default, strict when you ask
 
 Every parser returns `None` for a value it can't read. Pass `strict=True` to get an `IndoParseError` (a `ValueError`) instead:
@@ -75,6 +90,7 @@ Blank input (`None`, `""`, whitespace, and NaN for numbers) is missing data, not
 | `parse_rupiah` | Everything `parse_number` reads, plus `rb`/`ribu`/`k`, `jt`/`juta`, `M`/`miliar`/`milyar`, `T`/`triliun` |
 | `parse_date` | Indonesian and English month names and abbreviations (`Mei`, `Agt`, `Agu`, `Okt`, `Des`, `Nopember`, …), a leading day name, numeric dates with `/`, `-` or `.`, ISO dates, a trailing time. `order="auto"` (default), `"dmy"`, `"mdy"` or `"ymd"` |
 | `normalize_phone` | Indonesian mobile numbers with `0`, `+62`, `62`, `0062` or no prefix, any separators. `format="local"` (default), `"intl"` or `"wa"` |
+| `parse_nik` | 16-digit NIKs with or without separators; returns a `NIK` with region codes, province name, birth date and sex |
 
 ### Things to know
 
@@ -119,7 +135,7 @@ uv add indoparse
 from datetime import date
 from indoparse import (
     parse_number, parse_rupiah, infer_number_style,
-    parse_date, normalize_phone,
+    parse_date, normalize_phone, parse_nik,
     format_number, format_rupiah, format_date,
 )
 
@@ -142,6 +158,20 @@ normalize_phone("0812.3456.7890", format="wa")   # '6281234567890'
 format_rupiah(7500000)                            # 'Rp 7.500.000'
 format_date(date(1996, 5, 15), weekday=True)      # 'Rabu, 15 Mei 1996'
 ```
+
+### NIK
+
+```python
+nik = parse_nik("3171 0141 0190 0001")  # contoh sintetis
+nik.province_name   # 'DKI Jakarta'
+nik.birth_date      # date(1990, 1, 1)
+nik.sex             # 'female'  (perempuan: tanggal lahir +40)
+```
+
+- `parse_nik` hanya memeriksa **format**. NIK tidak punya digit pemeriksa, jadi NIK yang lolos belum tentu terdaftar.
+- Spasi, titik, dan tanda hubung dibuang; input `int` diterima. **Input `float` ditolak**: Excel hanya menyimpan 15 digit angka penting, jadi NIK yang tersimpan sebagai angka sudah kehilangan digit terakhirnya. Format kolom sebagai Teks sebelum mengisi atau menempel NIK.
+- Abad tahun lahir dipilih yang terbaru yang tidak di masa depan (isi `today=` untuk acuan tetap). Orang berusia 100 tahun ke atas terbaca 100 tahun lebih muda.
+- `province_name` adalah nama provinsi saat ini untuk kodenya. Untuk NIK lama dari Papua sebelum pemekaran 2022, kode `91` adalah Papua Barat dan `94` adalah Papua.
 
 ### Longgar secara bawaan, ketat bila diminta
 

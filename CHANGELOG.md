@@ -4,14 +4,21 @@ Semua perubahan penting dicatat di sini. Format mengikuti [Keep a Changelog](htt
 
 | Tanggal | Versi / PR | Perubahan | Spesifikasi / ADR |
 | --- | --- | --- | --- |
-| 2026-12-15 | — | Spesifikasi cek NIK untuk v0.2 (disetujui) | [v0.2-nik](docs/specs/v0.2-nik.md) |
+| 2026-12-15 | 0.2.0 (belum dirilis) | `parse_nik`: cek format NIK, membaca wilayah, tanggal lahir, jenis kelamin | [v0.2-nik](docs/specs/v0.2-nik.md), [0005](docs/adr/0005-hasil-nik-berupa-objek.md) |
 | 2026-12-15 | 0.1.0 | Rilis pertama (tag `v0.1.0`; terbit di PyPI menyusul): angka, rupiah, tanggal, nomor HP; repo publik, CI, rilis otomatis | [v0.1](docs/specs/v0.1.md), [0001](docs/adr/0001-python-tanpa-dependensi.md), [0002](docs/adr/0002-api-strict-dan-lenient.md), [0003](docs/adr/0003-lisensi-mit.md), [0004](docs/adr/0004-rilis-pypi-trusted-publishing.md) |
 
-## Belum dirilis
+## [0.2.0] - belum dirilis
 
 ### Ditambah
 
-- Spesifikasi `parse_nik` untuk v0.2 ([v0.2-nik](docs/specs/v0.2-nik.md)), disetujui: hasil berupa objek `NIK` dengan `province_name` dan `sex` `"male"`/`"female"`.
+- `parse_nik` dan objek `NIK` ([spesifikasi](docs/specs/v0.2-nik.md), [ADR 0005](docs/adr/0005-hasil-nik-berupa-objek.md)): cek format NIK 16 digit (kode provinsi, kabupaten/kota dan kecamatan bukan `00`, tanggal lahir yang ada, perempuan +40, nomor urut bukan `0000`), lalu membaca kode wilayah, `province_name`, `birth_date`, `sex` (`"male"`/`"female"`), dan `serial`. Spasi, titik, dan tanda hubung dibuang; `int` diterima, `float` ditolak (Excel membuang digit ke-16). Abad tahun lahir: yang terbaru yang tidak di masa depan, dengan argumen `today`.
+- `indoparse.nik.PROVINCES`: 38 kode provinsi dan namanya saat ini (Kepmendagri kode wilayah 2022 dan 2025), termasuk kode Papua `91`–`96`.
+- `IndoParseError.kind` bisa bernilai `"nik"`.
+- Tes tabel dan property test NIK; `parse_nik` ikut di tes konsistensi strict/lenient.
+
+### Diubah
+
+- Versi paket `0.2.0`.
 
 ## [0.1.0] - 2026-12-15
 

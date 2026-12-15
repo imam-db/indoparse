@@ -11,7 +11,7 @@ indoparse dirawat best-effort, jadi roadmap ini berisi **kemungkinan**, bukan ja
 | `parse_date`, `format_date` | 0.1 | Selesai | [v0.1](specs/v0.1.md) |
 | `normalize_phone` (nomor HP) | 0.1 | Selesai | [v0.1](specs/v0.1.md) |
 | Repo GitHub publik + CI (GitHub Actions) | 0.1 | Selesai | |
-| `parse_nik` (cek format NIK) | 0.2 | Spesifikasi disetujui, belum dikerjakan | [v0.2-nik](specs/v0.2-nik.md) |
+| `parse_nik` (cek format NIK) | 0.2 | Selesai, belum dirilis | [v0.2-nik](specs/v0.2-nik.md) |
 | Rilis ke PyPI (0.1.0) | 0.1 | Tertunda: publisher PyPI belum cocok | [ADR 0004](adr/0004-rilis-pypi-trusted-publishing.md) |
 
 ## Ide untuk v0.2
